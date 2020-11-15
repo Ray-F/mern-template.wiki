@@ -17,5 +17,5 @@ Type following commands:
 Type `yarn install` in the root project directory, then run `yarn run init` (installs dependencies of client & server folders).
 
 ### 5. Start development server
-Type `yarn run start` or `yarn run dev` to start your development server. Default hosts are ports 3000 for client, 9002 for server. To change the server port, rename .env.example (in server folder) to .env.local
+Type `yarn run start` or `yarn run dev` to start your development server. Default hosts are ports 3000 for client, 9002 for server. To change the server port, rename `.env.example` (in server folder) to `.env.local`
 
