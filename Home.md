@@ -9,9 +9,9 @@ Navigate to where you want to place the repository, and type: `git clone https:/
 
 ### 3. Set your new upstream
 Type following commands:
-> `git remote rename origin upstream`<br>
-> `git remote add <YOUR_GITHUB_URL>`<br>
-> `git push origin master`
+`git remote rename origin upstream`<br>
+`git remote add <YOUR_GITHUB_URL>`<br>
+`git push origin master`
 
 ### 4. Initialise your repository
 Type `yarn install` in the root project directory, then run `yarn run init` (installs dependencies of client & server folders).
